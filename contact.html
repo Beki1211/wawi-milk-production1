@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Wawi Milk Production</title>
+    <meta name="description" content="Contact Wawi Milk Production in Bahir Dar, Ethiopia. Reach us at embetwawi@gmail.com or call 0912138603 / 0902106494.">
+    <meta property="og:title" content="Contact Us - Wawi Milk Production">
+    <meta property="og:description" content="Get in touch with Wawi Milk Production. Located in Bahir Dar Medhaniyalem Industry Zone, Ethiopia.">
+    <meta property="og:image" content="images/wawi banner1.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Wawi Milk Production">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Wawi Milk Logo" class="header-logo-img">
+                <div class="logo">Wawi Milk</div>
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-translate="nav.home">Home</a></li>
+                    <li><a href="about.html" data-translate="nav.about">About Us</a></li>
+                    <li><a href="products.html" data-translate="nav.products">Products</a></li>
+                    <li><a href="process.html" data-translate="nav.process">Our Process</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+                    <li><a href="order.html" class="btn-order-header" data-translate="nav.order">Order Now</a></li>
+                </ul>
+            </nav>
+            
+            <div class="language-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="am">አማ</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 data-translate="contact.title">Contact Us</h1>
+        <p class="page-intro" data-translate="contact.intro">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+        
+        <div class="contact-container">
+            <div class="contact-form">
+                <h2 data-translate="contact.form.title">Get In Touch</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label data-translate="contact.form.name">Name</label>
+                        <input type="text" id="contact-name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="contact.form.email">Email</label>
+                        <input type="email" id="contact-email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label data-translate="contact.form.message">Message</label>
+                        <textarea id="contact-message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;" data-translate="contact.form.submit">Send Message</button>
+                </form>
+            </div>
+            
+            <div class="contact-info">
+                <h2 data-translate="contact.info.title">Contact Information</h2>
+                <div class="info-item">
+                    <h3 data-translate="contact.info.address">Address</h3>
+                    <p>Bahir Dar Medhaniyalem industry zone</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3 data-translate="contact.info.phone">Phone</h3>
+                    <p>0912138603/0902106494</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3 data-translate="contact.info.email">Email</h3>
+                    <p>embetwawi@gmail.com</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3 data-translate="contact.info.hours">Business Hours</h3>
+                    <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 8:00 AM - 12:00 PM<br>Sunday: Closed</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p data-translate="footer.rights">&copy; 2026 Wawi Milk Production. All rights reserved.</p>
+    </footer>
+    
+    <script src="js/language.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const name    = document.getElementById('contact-name').value;
+            const email   = document.getElementById('contact-email').value;
+            const message = document.getElementById('contact-message').value;
+            const lang    = localStorage.getItem('language') || 'en';
+
+            let subject, body;
+
+            if (lang === 'am') {
+                subject = 'መልእክት ከ ' + name;
+                body    = 'ሰላም ዋዊ ወተት ምርት፣\n\n'
+                        + 'ስም: ' + name + '\n'
+                        + 'ኢሜይል: ' + email + '\n\n'
+                        + 'መልእክት:\n' + message + '\n\n'
+                        + 'አመሰግናለሁ፣\n' + name;
+            } else {
+                subject = 'Message from ' + name;
+                body    = 'Hello Wawi Milk Production,\n\n'
+                        + 'Name: ' + name + '\n'
+                        + 'Email: ' + email + '\n\n'
+                        + 'Message:\n' + message + '\n\n'
+                        + 'Thank you,\n' + name;
+            }
+
+            // Open Gmail compose window
+            const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1'
+                + '&to=embetwawi@gmail.com'
+                + '&su=' + encodeURIComponent(subject)
+                + '&body=' + encodeURIComponent(body);
+
+            window.open(gmailUrl, '_blank');
+
+            // Show success message
+            const main = document.querySelector('main');
+            const existing = document.querySelector('.success-message');
+            if (existing) existing.remove();
+
+            const msg = document.createElement('div');
+            msg.className = 'success-message';
+            msg.textContent = lang === 'am'
+                ? '✓ ጂሜል እየተከፈተ ነው... እባክዎን መልእክቱን ይላኩ።'
+                : '✓ Opening Gmail... Please send the message.';
+            main.insertBefore(msg, main.firstChild);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            setTimeout(function() {
+                msg.style.opacity = '0';
+                setTimeout(function() { msg.remove(); }, 300);
+            }, 6000);
+
+            this.reset();
+        });
+    </script>
+</body>
+</html>

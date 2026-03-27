@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Wawi Milk Production</title>
+    <meta name="description" content="Browse Wawi Milk's fresh dairy products — fresh milk, traditional yogurt, strawberry yogurt, and premium cheese. Available in Bahir Dar, Ethiopia.">
+    <meta property="og:title" content="Our Products - Wawi Milk Production">
+    <meta property="og:description" content="Fresh milk, yogurt, and cheese from Wawi Milk Production in Bahir Dar, Ethiopia.">
+    <meta property="og:image" content="images/wawi banner1.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Wawi Milk Production">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Wawi Milk Logo" class="header-logo-img">
+                <div class="logo">Wawi Milk</div>
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-translate="nav.home">Home</a></li>
+                    <li><a href="about.html" data-translate="nav.about">About Us</a></li>
+                    <li><a href="products.html" data-translate="nav.products">Products</a></li>
+                    <li><a href="process.html" data-translate="nav.process">Our Process</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+                    <li><a href="order.html" class="btn-order-header" data-translate="nav.order">Order Now</a></li>
+                </ul>
+            </nav>
+            
+            <div class="language-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="am">አማ</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 data-translate="products.title">Our Products</h1>
+        <p class="page-intro" data-translate="products.intro">Browse our carefully curated selection of quality products.</p>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/Fresh Milk.jpg" alt="Fresh Milk" class="product-image">
+                <h3 data-translate="products.milk">Fresh Milk</h3>
+                <p data-translate="products.milk.desc">High-quality fresh milk produced daily with care and hygiene.</p>
+                <p class="product-price">250 ETB</p>
+                <a href="order.html" class="btn-order-product" data-translate="products.orderBtn">Order Now</a>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/yogurt.jpg" alt="Traditional Yogurt" class="product-image">
+                <h3 data-translate="products.yogurt">Traditional Yogurt</h3>
+                <p data-translate="products.yogurt.desc">Authentic Ethiopian yogurt made with traditional methods.</p>
+                <p class="product-price">180 ETB</p>
+                <a href="order.html" class="btn-order-product" data-translate="products.orderBtn">Order Now</a>
+            </div>
+            
+            <div class="product-card">
+                <img src="images/Strawberry Yogurt.jpg" alt="Strawberry Yogurt" class="product-image">
+                <h3 data-translate="products.strawberry">Strawberry Yogurt</h3>
+                <p data-translate="products.strawberry.desc">Delicious yogurt with natural strawberry flavor.</p>
+                <p class="product-price">200 ETB</p>
+                <a href="order.html" class="btn-order-product" data-translate="products.orderBtn">Order Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="images/Fresh Cheese.jpg" alt="Fresh Cheese" class="product-image">
+                <h3 data-translate="products.cheese">Fresh Cheese</h3>
+                <p data-translate="products.cheese.desc">Premium quality cheese made from the finest ingredients.</p>
+                <p class="product-price">350 ETB</p>
+                <a href="order.html" class="btn-order-product" data-translate="products.orderBtn">Order Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="images/mozzorella cheese.jpg" alt="Mozzarella Cheese" class="product-image">
+                <h3 data-translate="products.mozzarella">Mozzarella Cheese</h3>
+                <p data-translate="products.mozzarella.desc">Soft and creamy mozzarella cheese perfect for any dish.</p>
+                <p class="product-price">400 ETB</p>
+                <a href="order.html" class="btn-order-product" data-translate="products.orderBtn">Order Now</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p data-translate="footer.rights">&copy; 2026 Wawi Milk Production. All rights reserved.</p>
+    </footer>
+    
+    <script src="js/language.js"></script>
+    <script src="js/mobile-menu.js"></script>
+</body>
+</html>

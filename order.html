@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Wawi Milk Production</title>
+    <meta name="description" content="Place your order for fresh dairy products from Wawi Milk Production. Fresh milk, yogurt, and cheese delivered in Bahir Dar, Ethiopia.">
+    <meta property="og:title" content="Order Now - Wawi Milk Production">
+    <meta property="og:description" content="Order fresh milk, yogurt, and cheese from Wawi Milk Production in Bahir Dar, Ethiopia.">
+    <meta property="og:image" content="images/wawi banner1.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Wawi Milk Production">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.jpg" alt="Wawi Milk Logo" class="header-logo-img">
+                <div class="logo">Wawi Milk</div>
+            </a>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" data-translate="nav.home">Home</a></li>
+                    <li><a href="about.html" data-translate="nav.about">About Us</a></li>
+                    <li><a href="products.html" data-translate="nav.products">Products</a></li>
+                    <li><a href="process.html" data-translate="nav.process">Our Process</a></li>
+                    <li><a href="contact.html" data-translate="nav.contact">Contact</a></li>
+                    <li><a href="order.html" class="btn-order-header" data-translate="nav.order">Order Now</a></li>
+                </ul>
+            </nav>
+            
+            <div class="language-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="am">አማ</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 data-translate="order.title">Place Your Order</h1>
+        <p class="page-intro" data-translate="order.intro">Fill out the form below to complete your purchase.</p>
+        
+        <form class="order-form" id="order-form">
+            <div class="form-group">
+                <label data-translate="order.form.name">Full Name</label>
+                <input type="text" id="order-name" required>
+            </div>
+            
+            <div class="form-group">
+                <label data-translate="order.form.email">Email</label>
+                <input type="email" id="order-email" required>
+            </div>
+            
+            <div class="form-group">
+                <label data-translate="order.form.product">Product</label>
+                <select id="order-product">
+                    <option>Fresh Milk - 250 ETB</option>
+                    <option>Traditional Yogurt - 180 ETB</option>
+                    <option>Strawberry Yogurt - 200 ETB</option>
+                    <option>Fresh Cheese - 350 ETB</option>
+                    <option>Mozzarella Cheese - 400 ETB</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label data-translate="order.form.quantity">Quantity</label>
+                <input type="number" id="order-quantity" value="1" min="1">
+            </div>
+            
+            <div class="form-group">
+                <label data-translate="order.form.address">Shipping Address</label>
+                <textarea id="order-address" rows="4" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%;" data-translate="order.form.submit">Place Order</button>
+        </form>
+    </main>
+
+    <footer>
+        <p data-translate="footer.rights">&copy; 2026 Wawi Milk Production. All rights reserved.</p>
+    </footer>
+    
+    <script src="js/language.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script src="js/order-form.js"></script>
+</body>
+</html>
